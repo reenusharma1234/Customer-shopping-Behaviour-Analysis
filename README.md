@@ -1,6 +1,6 @@
 Overview
                                                            
-                                                           CUSTOMER SHOPPING BEHAVIOUR ANALYSIS
+                                          CUSTOMER SHOPPING BEHAVIOUR ANALYSIS
 The Customer Shopping Behaviour Analysis project focuses on analyzing customer purchase patterns to generate meaningful business insights.
 
 In today’s retail and e-commerce environment, businesses generate large volumes of data, but this data becomes valuable only when transformed into actionable insights. This project uses data analysis techniques to understand customer behavior and support better decision-making.
